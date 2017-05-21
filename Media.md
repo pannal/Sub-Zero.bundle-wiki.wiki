@@ -19,18 +19,9 @@ When selecting a media, while like browsing a library from Sub-Zero, you are pre
 
 ![Media2](https://github.com/pannal/Sub-Zero.bundle/blob/master/Wiki/ImagesV2/GUI/_ITEM_/Item2.png)
 
+1-3. Action for the selected language 
 5. Add this media to the "ignore list", so Sub-Zero will skip this in the future
 
-Below is shown the menu after selecting to search for a subtitle for a specific language
- 
-
-
-1. Back to home
- * returns you to the home menu of Sub-Zero
-2. Back to media menu
- * returns you to the menu of the individual media
-3. Allows you to research for subtitles for the selected language
-4. Download the selected subtitle
 
 [[Back to User Guide|User-Guide]]
 
