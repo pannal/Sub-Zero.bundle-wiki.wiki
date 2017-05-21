@@ -1,5 +1,3 @@
-TODO: Fix pictures
-
 You'll need to setup the order of the Metadata agents, as well as the order they execute in, so read along:
 
 First select the settings, and then the server leaf
