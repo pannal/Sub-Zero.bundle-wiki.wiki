@@ -1,3 +1,5 @@
+#TODO: Replace pics, and make text match
+
 # Preword
 When you are reading this page, we assume, that you already [[installed|Installation]] and [[configured|Configuration]] Sub-Zero, and if not, then please do that first.
 
