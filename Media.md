@@ -6,6 +6,7 @@ When selecting a media, while like browsing a library from Sub-Zero, you are pre
 
 1. Back to home
  * returns you to the home menu of Sub-Zero
+2. 
 2. Refresh <Media title>
  * Refresh media info, and if new/changed subtitles are present, the info will be updated
 3. Auto-search: <Media title>
