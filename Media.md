@@ -13,9 +13,9 @@ When selecting a media, while like browsing a library from Sub-Zero, you are pre
    * Same as doing a refresh from Plex Web itself
 4. Force-find subtitled: <Media title>
    * This will issue a Plex Media Server "Forced Refresh"
-   - All metadata except locked items will be refreshed
-   - All current subtitles will be discarded from agent downloads, and new ones will be fetched/downloaded
-   - Locally stored subs (Next to the media) will not be touched unless they're named exactly the way SZ would name the downloaded ones
+     - All metadata except locked items will be refreshed
+     - All current subtitles will be discarded from agent downloads, and new ones will be fetched/downloaded
+     - Locally stored subs (Next to the media) will not be touched unless they're named exactly the way SZ would name the downloaded ones
 
 ![Media2](https://github.com/pannal/Sub-Zero.bundle/blob/master/Wiki/ImagesV2/GUI/_ITEM_/Item2.png)
 
