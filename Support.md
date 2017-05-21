@@ -1,3 +1,5 @@
+#TODO: NAME THE NEW FANCY LOG THING
+
 # Support
 
 If you have a question about Sub-Zero, please post a question in the [forum support thread](https://forums.plex.tv/discussion/186575)
