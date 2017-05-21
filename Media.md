@@ -11,15 +11,11 @@ When selecting a media, while like browsing a library from Sub-Zero, you are pre
 3. Refresh <Media title>
  * Refresh media info, and if new/changed subtitles are present, the info will be updated
  * Same as doing a refresh from Plex Web itself
-3. Auto-search: <Media title>
+4. Force-find subtitled: <Media title>
  * This will issue a Plex Media Server "Forced Refresh"
    - All metadata except locked items will be refreshed
    - All current subtitles will be discarded from agent downloads, and new ones will be fetched/downloaded
    - Locally stored subs (Next to the media) will not be touched unless they're named exactly the way SZ would name the downloaded ones
-4. List <Language> subtitles
-   - All enabled providers will be searched for available subtitles, and shown in an ordered list, with the best match on the top
-    - you will have to refresh in order to see progress in the fetching of this info
-   - After list is populated, you can select one, and it will be downloaded
 
 ![Media2](https://github.com/pannal/Sub-Zero.bundle/blob/master/Wiki/ImagesV2/GUI/_ITEM_/Item2.png)
 
