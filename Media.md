@@ -17,11 +17,12 @@ When selecting a media, while like browsing a library from Sub-Zero, you are pre
 
 ![Media2](https://github.com/pannal/Sub-Zero.bundle/blob/master/Wiki/ImagesV2/GUI/_ITEM_/Item2.png)
 
-1. [Action](https://github.com/pannal/Sub-Zero.bundle-wiki/wiki/Actions) for the selected language 
+1. [[Action|Action]]
 2. [Action](https://github.com/pannal/Sub-Zero.bundle-wiki/wiki/Actions) for the selected language 
 3. [Action](https://github.com/pannal/Sub-Zero.bundle-wiki/wiki/Actions) for the selected language 
 4. Add this media to the "ignore list", so Sub-Zero will skip this in the future
 
+ [[List _Language_ subtitles|List]]
 
 [[Back to User Guide|User-Guide]]
 
