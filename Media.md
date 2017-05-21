@@ -5,14 +5,14 @@ When selecting a media, while like browsing a library from Sub-Zero, you are pre
 ![Media1](https://github.com/pannal/Sub-Zero.bundle/blob/master/Wiki/ImagesV2/GUI/_ITEM_/Item1.png) 
 
 1. Back to home
- * returns you to the home menu of Sub-Zero
+  * returns you to the home menu of Sub-Zero
 2. Find local subtitles (don't refresh metadata)
- * This will search for local subtitles, without refreshing metedata in PMS
+  * This will search for local subtitles, without refreshing metedata in PMS
 3. Refresh <Media title>
- * Refresh media info, and if new/changed subtitles are present, the info will be updated
- * Same as doing a refresh from Plex Web itself
+  * Refresh media info, and if new/changed subtitles are present, the info will be updated
+  * Same as doing a refresh from Plex Web itself
 4. Force-find subtitled: <Media title>
- * This will issue a Plex Media Server "Forced Refresh"
+  * This will issue a Plex Media Server "Forced Refresh"
    - All metadata except locked items will be refreshed
    - All current subtitles will be discarded from agent downloads, and new ones will be fetched/downloaded
    - Locally stored subs (Next to the media) will not be touched unless they're named exactly the way SZ would name the downloaded ones
