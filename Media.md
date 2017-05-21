@@ -1,5 +1,3 @@
-TODO: Make text match picture
-
 When selecting a media, while like browsing a library from Sub-Zero, you are presented with the following menu:
 
 ![Media1](https://github.com/pannal/Sub-Zero.bundle/blob/master/Wiki/ImagesV2/GUI/_ITEM_/Item1.png) 
