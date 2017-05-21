@@ -16,7 +16,7 @@ your library folders should be writable by the user your Plex server runs as
 
 ### After I install Sub-Zero it finds some but not all subtitles for my media
 
-[You might be hitting rate-limits if you search a large library](https://github.com/pannal/Sub-Zero.bundle/wiki/User-Guide#attention-on-the-initial-refresh)
+[FIXME You might be hitting rate-limits if you search a large library](https://github.com/pannal/Sub-Zero.bundle/wiki/User-Guide#attention-on-the-initial-refresh)
 
 ### Sub-Zero Reports "Please enable me; currently I do nothing"
 
