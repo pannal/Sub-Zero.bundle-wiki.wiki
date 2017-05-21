@@ -17,11 +17,14 @@ When selecting a media, while like browsing a library from Sub-Zero, you are pre
    - All enabled providers will be searched for available subtitles, and shown in an ordered list, with the best match on the top
     - you will have to refresh in order to see progress in the fetching of this info
    - After list is populated, you can select one, and it will be downloaded
+
+![Media2](https://github.com/pannal/Sub-Zero.bundle/blob/master/Wiki/ImagesV2/GUI/_ITEM_/Item2.png)
+
 5. Add this media to the "ignore list", so Sub-Zero will skip this in the future
 
 Below is shown the menu after selecting to search for a subtitle for a specific language
  
-![Media](https://github.com/pannal/Sub-Zero.bundle/blob/master/Wiki/Images/Item_2.png)
+
 
 1. Back to home
  * returns you to the home menu of Sub-Zero
