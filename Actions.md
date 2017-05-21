@@ -5,7 +5,7 @@ When on an item, and selecting action for _Language_ subtitle, the following men
 
 1. Return to main Sub-Zero menu
 2. Return to media menu
-3. [List _Lanugage_ subtitles](https://github.com/pannal/Sub-Zero.bundle-wiki/wiki/List)
+3. [[List _Lanugage_ subtitles]|List]]
 4. Modify _Language_ subtitle
 
 
