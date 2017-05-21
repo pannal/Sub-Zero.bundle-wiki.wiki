@@ -24,7 +24,7 @@ Locate your [Plex Meta-Data Agents](https://support.plex.tv/hc/en-us/articles/20
 
 ### Sub-Zero doesn't find any or wrong subtitles for my media
 
-Although SZ tries to be smart, folder/file-naming may be your issue. See [FIXME How Matching Works] (https://github.com/pannal/Sub-Zero.bundle/wiki/How-Matching-Works) for more info.
+Although SZ tries to be smart, folder/file-naming may be your issue. See [FIXME How Matching Works](https://github.com/pannal/Sub-Zero.bundle/wiki/How-Matching-Works) for more info.
 
 Also you may want to [FIXME adjust the scoring system](https://github.com/pannal/Sub-Zero.bundle/wiki/Media-Score).
 
