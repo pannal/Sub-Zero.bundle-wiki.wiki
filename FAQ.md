@@ -18,21 +18,23 @@ your library folders should be writable by the user your Plex server runs as
 
 ### After I install Sub-Zero it finds some but not all subtitles for my media
 
-[FIXME You might be hitting rate-limits if you search a large library](https://github.com/pannal/Sub-Zero.bundle/wiki/User-Guide#attention-on-the-initial-refresh)
+[You might be hitting rate-limits if you search a large library](https://github.com/pannal/Sub-Zero.bundle/wiki/User-Guide#attention-on-the-initial-refresh)
 
 ### Sub-Zero Reports "Please enable me; currently I do nothing"
 
-Locate your [Plex Meta-Data Agents](https://support.plex.tv/hc/en-us/articles/200241558-Agents) settings, and you will see a new source available for Sub-Zero. As of writing, this Sub-Zero meta-data source is found on libraries of type "Movies" or "Shows". See [FIXME this page](https://github.com/pannal/Sub-Zero.bundle/wiki/Agent-configuration) for more info
+Locate your [Plex Meta-Data Agents](https://support.plex.tv/hc/en-us/articles/200241558-Agents) settings, and you will see a new source available for Sub-Zero. As of writing, this Sub-Zero meta-data source is found on libraries of type "Movies" or "Shows". See [this page](https://github.com/pannal/Sub-Zero.bundle/wiki/Agent-configuration) for more info
 
 ### Sub-Zero doesn't find any or wrong subtitles for my media
 
-Although SZ tries to be smart, folder/file-naming may be your issue. See [FIXME How Matching Works](https://github.com/pannal/Sub-Zero.bundle/wiki/How-Matching-Works) for more info.
+Although SZ tries to be smart, folder/file-naming may be your issue. See [How Matching Works](https://github.com/pannal/Sub-Zero.bundle/wiki/How-Matching-Works) for more info.
 
-Also you may want to [FIXME adjust the scoring system](https://github.com/pannal/Sub-Zero.bundle/wiki/Media-Score).
+Also you may want to [adjust the scoring system](https://github.com/pannal/Sub-Zero.bundle/wiki/Media-Score).
 
 ### Where are the logs
 
 See [FIXME Support](https://github.com/pannal/Sub-Zero.bundle/wiki/Support#support)
+
+[[Support|Support#support]]
 
 ### What is the "I keep the exact release title" setting?
 
