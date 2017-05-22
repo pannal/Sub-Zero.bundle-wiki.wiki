@@ -48,11 +48,11 @@ The video codec matches (x264, XViD, ...).
 ### resolution (Score: 4 (v2: 2))
 The resolution matches (720p, 1080p, ...). Probably one of the parameters that can be ignored the most. Hence the low score.
 
-
+<a name="audio_codec-score-2"></a>
 ### audio_codec (Score: 2 (v2: 3))
 The audio codec matches (AAC, MP3, ...). Probably one of the parameters that can be ignored the most. Hence the low score.
 
-
+<a name="hearing_impaired-score-1"></a>
 ### hearing_impaired (Score: 1)
 The hearing impaired flag matches your Sub-Zero setting. (E.g. you've got the setting at force-HI and the subtitle is hearing impaired: match)
 
