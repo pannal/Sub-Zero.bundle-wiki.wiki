@@ -38,7 +38,7 @@ The season number matches yours.
 ### episode (Score: 11 (v2: 30))
 The episode number matches yours.
 
-
+<a name="release_group-score-11"></a>
 ### release_group (Score: 11 (v2: 15))
 The release group for that particular subtitle matches the release group of your media file.
 
