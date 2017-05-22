@@ -1,4 +1,4 @@
-TODO: Fix links
+**TODO PAGE DONE...REMOVE THIS LINE WHEN GOING ONLINE**
 
 ### Sub-Zero is not visible among the channels
 Most likely, channel mode has been disabled. See [[EnableChannel|Sub‐Zero Configuration#Enable]]
