@@ -9,9 +9,13 @@ Sub-Zero will search on the following sites for the best matching subtitles:
 * ~~TheSubDB~~
 * Podnapisi.NET
 * Addic7ed
+* Legendas TV (mostly pt-BR)
 * TVsubtitles.net
+* NapiProjekt.pl (Polish)
+* Shooter.cn (Chinese)
+* SubsCenter (Hebrew)
 
-All providers can be disabled or enabled on a per provider setting. Certain preferences change the behaviour of subliminal, for instance the minimum score of subtitles to download, or whether to download hearing impaired subtitles or not. The agent stores the subtitles as metadata, but can be [[FIXME configured|Sub‐Zero-Configuration#wiki-store]] to store it next to the media files.
+All providers can be disabled or enabled on a per provider setting. Certain preferences change the behaviour of subliminal, for instance the minimum score of subtitles to download, or whether to download hearing impaired subtitles or not. The agent stores the subtitles as metadata, but can be [[configured|Sub‐Zero-Configuration#wiki-store]] to store it next to the media files.
 
 [[Next page|Installation]]
 
