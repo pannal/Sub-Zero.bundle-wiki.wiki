@@ -1,3 +1,5 @@
+**TODO: REPLACE PICS AND ADJ. TEXT**
+
 # Advanced Usage
 Here you'll find information about adv. usage, and please only use the info below, if you know what you are doing
 
