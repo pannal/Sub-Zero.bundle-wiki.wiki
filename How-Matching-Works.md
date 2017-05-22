@@ -1,3 +1,5 @@
+**TODO PAGE DONE...REMOVE THIS LINE WHEN GOING ONLINE**
+
 Simple answer: SZ matches filenames against subtitle info.
 
 A score of a subtitle is determined by the matching components of the media metadata (mostly from the filename) against the available subtitle info (depends on the provider). If your minimum movie score setting in SZ is too high and the info contained in the filename amounts to less than the score, the subtitles found on any provider won't match.
