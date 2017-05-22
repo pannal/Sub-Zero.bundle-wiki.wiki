@@ -14,26 +14,20 @@ The specific hash of your local file matches against the hash given by the subti
 ### imdb_id (Score: 110 (v2: n/a))
 The IMDB ID of the subtitle provider's returned data matches your locally stored IMDB ID.
 
-
 ### tvdb_id (Score: 88 (v2: n/a))
 The TVDB ID of the subtitle provider's returned data matches your locally stored TVDB ID.
-
 
 ### series (Score: 44 (v2: 180))
 The series title matches.
 
-
 ### year (Score: 44 (v2: 90))
 The year info of the series matches (either none given or correct one given)
-
 
 ### title (Score: 22 (v2: n/a))
 The _episode_ title given matches.
 
-
 ### season (Score: 11 (v2: 30))
 The season number matches yours.
-
 
 ### episode (Score: 11 (v2: 30))
 The episode number matches yours.
@@ -42,14 +36,12 @@ The episode number matches yours.
 ### release_group (Score: 11 (v2: 15))
 The release group for that particular subtitle matches the release group of your media file.
 
-
+<a name="format-score-6"></a>
 ### format (Score: 6 (v2: 7))
 The format matches (HDTV, BluRay, WEB-DL, WEBRip, DVDRip, ...).
 
-
 ### video_codec (Score: 4 (v2: 2))
 The video codec matches (x264, XViD, ...).
-
 
 ### resolution (Score: 4 (v2: 2))
 The resolution matches (720p, 1080p, ...). Probably one of the parameters that can be ignored the most. Hence the low score.
