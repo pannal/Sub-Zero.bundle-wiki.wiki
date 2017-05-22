@@ -6,7 +6,7 @@ Every significant property has a particular score assigned. When evaluating whic
 The minimum score a subtitle has to have for it to be downloaded by Sub-Zero can be set in the preferences dialog. The defaults should fit perfectly for most people, you may wish to customize them to your likings, though. Have a look below, then.
 
 # Properties (TV Series)
-
+<a name="hash-score-137"></a>
 ### hash (Score: 137 (v2: 359))
 The specific hash of your local file matches against the hash given by the subtitle provider for the file(s) it matches perfectly for. This is error-prone as people tend to add wrong hashes for wrong subtitles on OpenSubtitles especially. That's why Sub-Zero sanity-checks the hashes and only applies the score if certain other parameters match correctly (`series`, `season`, `episode`, `format`).
 
