@@ -44,6 +44,7 @@ The format matches (HDTV, BluRay, WEB-DL, WEBRip, DVDRip, ...).
 ### video_codec (Score: 4 (v2: 2))
 The video codec matches (x264, XViD, ...).
 
+<a name="resolution-score-4"></a>
 ### resolution (Score: 4 (v2: 2))
 The resolution matches (720p, 1080p, ...). Probably one of the parameters that can be ignored the most. Hence the low score.
 
