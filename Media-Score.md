@@ -40,6 +40,7 @@ The release group for that particular subtitle matches the release group of your
 ### format (Score: 6 (v2: 7))
 The format matches (HDTV, BluRay, WEB-DL, WEBRip, DVDRip, ...).
 
+<a name="video_codec-score-4"></a>
 ### video_codec (Score: 4 (v2: 2))
 The video codec matches (x264, XViD, ...).
 
