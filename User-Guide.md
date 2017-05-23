@@ -4,9 +4,11 @@
 When you are reading this page, we assume, that you already [[installed|Installation]] and [[configured|Configuration]] Sub-Zero, and if not, then please do that first.
 
 # Recommended steps
-Create an account and provide your credentials (in the plugin configuration) for:
+Create an account and provide your credentials if using the following providers in the plugin configuration for:
 * Addic7ed
 * Opensubtitles
+* Legendas
+* SubsCenter
 
 # Attention on the initial refresh
 When you first use this plugin and run a refresh on all of your media, you may be blacklisted out of excessive usage by some or all of the subtitle providers depending on your library's size. This will result in a bunch of errors in the log files as well as missing subtitles.
