@@ -41,7 +41,7 @@ Sub-Zero allows you to select the best subtitle from multiple providers,thus pro
  * When enabled, subliminal finds embedded subtitles (ignoring forced) that are already present within the media file.
 3. Scan: Include external subtitles: 
  * When enabled, subliminal finds subtitles located near the media file (or in the configured sub-folder) on the filesystem. (SideCars)
-4. Scan: include "exotic" external subtitle formats (anything else than .srt/.ssa/.ass)
+4. Scan: include "exotic" embedded or external subtitle formats (anything else than .srt/.ssa/.ass)
  * Enabling this if you got subtitles in other formats than above, but do note, that they most likely req. transcoding
 5. Scores
  * Minimum score for TV-Show subtitle download (keep the default value for best results): 
