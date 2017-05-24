@@ -21,7 +21,7 @@ Since 1.3.0 Sub-Zero not only comes as an agent plugin, but also has channel pro
 
 To access the channel menu, start by selecting the Channel menu, followed by clicking on the image for Sub-Zero, and **not** the gear icon.
 
-![Channels](https://github.com/pannal/Sub-Zero.bundle/blob/master/Wiki/Images/Select_Channels.png) ![Channel1](https://github.com/pannal/Sub-Zero.bundle/blob/master/Wiki/Images/Channel_1.png)
+![Channels](https://github.com/pannal/Sub-Zero.bundle/blob/master/Wiki/ImagesV2/Channel/Select_Channels.png) ![Channel1](https://github.com/pannal/Sub-Zero.bundle/blob/master/Wiki/Images/Channel_1.png)
 
 The Channel menu will then show, and we'll go through that in a few steps:
 
