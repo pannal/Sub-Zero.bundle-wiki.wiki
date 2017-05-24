@@ -12,5 +12,10 @@ If you wanna support above, then please become a Patreon starting at **1 $ / mon
 If you on the other hand wants to show your gratitude towards the time, that the developers spend on this project, then buy them a beer instead
 [![Donate](https://www.paypalobjects.com/en_US/i/btn/btn_donate_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=G9VKR2B8PMNKG)<br>
 
+With either of above, you ensure, that the developers keeps fine-tuning and enhancing Sub-Zero
+
+_Thanks for reading_
+
+  
 
  
