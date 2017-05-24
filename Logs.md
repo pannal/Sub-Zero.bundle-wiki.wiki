@@ -1,3 +1,5 @@
+**#TODO: Insert pic of Adv. func menu when avail**
+
 If you are asked to get the log files, and upload them as a zip, then this is how to do that, if Sub-Zero is up and running:
 
 In Plex Media Server (PMS) Web Client, select Channels
@@ -11,3 +13,6 @@ Then select the Sub-Zero channel
 Then select "Advanced functions" at the very bottom
 
 ![Adv. function](https://github.com/pannal/Sub-Zero.bundle/blob/master/Wiki/ImagesV2/GUI/MainMenu/GUI_Menu2.png)
+
+Then select "Get my logs" and a link will show.
+Copy and paste that into a new browser tab, and a zip file will be downloaded with your log files
