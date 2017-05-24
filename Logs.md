@@ -1,6 +1,6 @@
 **#TODO: Insert pic of Adv. func menu when avail**
 
-IF Sub-Zero will not launch at all, then scroll down
+IF Sub-Zero will not launch at all, then scroll [[down|Logs#Not Started]]
 
 # Sub-Zero is up and running
 
@@ -20,7 +20,7 @@ Then select "Advanced functions" (Item 4) at the very bottom
 
 Then select "Get my logs" and a link will show.
 Copy and paste that into a new browser tab, and a zip file will be downloaded with your log files
-
+<a name="Not Started"></a>
 # Sub-Zero will not start
 
 If Sub-Zero will not show up (Not running), then first of all, check that channel mode simply hasn't been [[disabled|FAQ]]
