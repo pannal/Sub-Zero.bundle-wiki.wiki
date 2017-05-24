@@ -1,5 +1,9 @@
 **#TODO: Insert pic of Adv. func menu when avail**
 
+IF Sub-Zero will not launch at all, then scroll down
+
+# Sub-Zero is up and running
+
 If you are asked to get the log files, and upload them as a zip, then this is how to do that, if Sub-Zero is up and running:
 
 In Plex Media Server (PMS) Web Client, select Channels
@@ -16,3 +20,5 @@ Then select "Advanced functions" at the very bottom
 
 Then select "Get my logs" and a link will show.
 Copy and paste that into a new browser tab, and a zip file will be downloaded with your log files
+
+# Sub-Zero will not start
