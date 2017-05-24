@@ -18,6 +18,7 @@ When creating an issue, remember:
 <a name="logging"></a>
 * get `Library/Application Support/Plex Media Server/Logs/PMS Plugin Logs/com.plexapp.agents.subzero.log`; there may be multiple logs (`com.plexapp.agents.subzero.log.*`) depending on the amount of Videos you're refreshing
 * post your log files [to any public pastebin service](http://pastebin.com/), or zip them up and post them **as an attachment or link** to the bug-ticket or [the public forum thread](https://forums.plex.tv/discussion/186575)
+* Do **NOT** copy/paste the entire log as text into the message. We need the real files ;-)
 
 **Remember**: If you're using the [[manual installation|Developers-Corner]], before you open a bug-ticket please double-check, that you've deleted the Sub-Zero.bundle folder **BEFORE** every update (to avoid .pyc leftovers)
 
