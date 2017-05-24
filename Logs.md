@@ -14,7 +14,7 @@ Then select the Sub-Zero channel
 
 ![Click on SZ](https://github.com/pannal/Sub-Zero.bundle/blob/master/Wiki/ImagesV2/Channel/Not_Select_Gear_Icon.png)
 
-Then select "Advanced functions" at the very bottom
+Then select "Advanced functions" (Item 4) at the very bottom
 
 ![Adv. function](https://github.com/pannal/Sub-Zero.bundle/blob/master/Wiki/ImagesV2/GUI/MainMenu/GUI_Menu2.png)
 
