@@ -24,3 +24,8 @@ Copy and paste that into a new browser tab, and a zip file will be downloaded wi
 # Sub-Zero will not start
 
 If Sub-Zero will not show up (Not running), then first of all, check that channel mode simply hasn't been [[disabled|FAQ]]
+If above is not the issue, then we sadly need all the logs from Plex Media Server (PMS), both from PMS itself, as well as the plugin logs.
+
+How to get the logs:
+* Use [WebTools Log Module](https://forums.plex.tv/discussion/126254), if that's an installed plugin
+* [Manually](https://support.plex.tv/hc/en-us/articles/200250417-Plex-Media-Server-Log-Files)
