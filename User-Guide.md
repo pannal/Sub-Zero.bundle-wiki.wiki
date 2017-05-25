@@ -25,7 +25,7 @@ To access the channel menu, start by selecting the Channel menu, followed by cli
 
 The Channel menu will then show, and we'll go through that in a few steps:
 
-![Channel1](https://github.com/pannal/Sub-Zero.bundle/blob/master/Wiki/Images/Channel_1_1.png)
+![Channel1](https://github.com/pannal/Sub-Zero.bundle/blob/master/Wiki/ImagesV2/Channel/Select_View.png)
 
 ![Settings](https://github.com/pannal/Sub-Zero.bundle/blob/master/Wiki/ImagesV2/GUI/MainMenu/GUI_Menu1.png)
 
