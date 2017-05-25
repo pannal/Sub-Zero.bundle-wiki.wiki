@@ -45,7 +45,7 @@ The Channel menu will then show, and we'll go through that in a few steps:
 5. Search for missing subtitles
    * runs the search-for-missing-subtitles task manually. This normally runs periodically as configured via [scheduler configuration](https://github.com/pannal/Sub-Zero.bundle/wiki/Sub%E2%80%90Zero-Configuration#scheduler-configuration). 
 
-![Settings](https://github.com/pannal/Sub-Zero.bundle/blob/master/Wiki/Images/Channel_3.png)
+![Settings](https://github.com/pannal/Sub-Zero.bundle/blob/master/Wiki/ImagesV2/GUI/MainMenu/GUI_Menu2.png)
 
 1. Display [Ignore list](#ignore)
   * List all items in the [Ignore list](#ignore), and allowing you to remove an item, if needed
