@@ -27,7 +27,7 @@ The Channel menu will then show, and we'll go through that in a few steps:
 
 ![Channel1](https://github.com/pannal/Sub-Zero.bundle/blob/master/Wiki/Images/Channel_1_1.png)
 
-![Settings](https://github.com/pannal/Sub-Zero.bundle/blob/master/Wiki/Images/Channel_2.png)
+![Settings](https://github.com/pannal/Sub-Zero.bundle/blob/master/Wiki/ImagesV2/GUI/MainMenu/GUI_Menu1.png)
 
 1. On Deck Items
  * Here you see the medias that are On Deck (returned by the Plex API), allowing you to:
