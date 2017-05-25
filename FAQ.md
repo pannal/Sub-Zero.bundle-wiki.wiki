@@ -32,7 +32,7 @@ Also you may want to [[adjust the scoring system|Media-Score]].
 
 ### Where are the logs
 
-See [[Support|Support#support]]
+See [[Logs|Logs]]
 
 ### What is the "I keep the exact release title" setting?
 
