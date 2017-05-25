@@ -14,7 +14,7 @@ Plex forum thread: [https://forums.plex.tv/discussion/186575](https://forums.ple
 
 
 ***
-> **Being asked for logs? [[Check here|Support#logging]]!**
+> **Being asked for logs? [[Check here|Logs]]!**
 
 ***
 
