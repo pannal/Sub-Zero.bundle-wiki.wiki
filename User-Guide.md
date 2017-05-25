@@ -37,13 +37,13 @@ The Channel menu will then show, and we'll go through that in a few steps:
 2. Recently-added Items
     * Same as above, but for Recently Added Items
 3. Items with missing subtitles
- * Here you search for items considered recent (See the [[Sub‐Zero Configuration|Sub‐Zero-Configuration]] menu)
-   - you can then select the individual medias, and select between the medias as on above
+   * Here you search for items considered recent (See the [[Sub‐Zero Configuration|Sub‐Zero-Configuration]] menu)
+     - you can then select the individual medias, and select between the medias as on above
 4. Browse all items
- * here you start by selecting a library, and then a media based on the alphabet list.
-   - after that, menu is as [this](https://github.com/pannal/Sub-Zero.bundle/wiki/Media)
+   * here you start by selecting a library, and then a media based on the alphabet list.
+     - after that, menu is as [this](https://github.com/pannal/Sub-Zero.bundle/wiki/Media)
 5. Search for missing subtitles
- * runs the search-for-missing-subtitles task manually. This normally runs periodically as configured via [scheduler configuration](https://github.com/pannal/Sub-Zero.bundle/wiki/Sub%E2%80%90Zero-Configuration#scheduler-configuration). 
+   * runs the search-for-missing-subtitles task manually. This normally runs periodically as configured via [scheduler configuration](https://github.com/pannal/Sub-Zero.bundle/wiki/Sub%E2%80%90Zero-Configuration#scheduler-configuration). 
 
 ![Settings](https://github.com/pannal/Sub-Zero.bundle/blob/master/Wiki/Images/Channel_3.png)
 
