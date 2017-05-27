@@ -38,9 +38,9 @@ The Channel menu will then show, and we'll go through that in a few steps:
      - you can then select the individual medias, and select between the medias as on above
 4. Browse all items
    * here you start by selecting a library, and then a media based on the alphabet list.
-     - after that, menu is as [[this]|Media]]
+     - after that, menu is as [[this|Media]]
 5. Search for missing subtitles
-   * runs the search-for-missing-subtitles task manually. This normally runs periodically as configured via [[scheduler configuration|Sub-Zero-Configuration#scheduler-configuration]]. 
+   * runs the search-for-missing-subtitles task manually. This normally runs periodically as configured via [[scheduler configuration|Sub‐Zero-Configuration#scheduler-configuration]]. 
 
 ![Settings](https://github.com/pannal/Sub-Zero.bundle/blob/master/Wiki/ImagesV2/GUI/MainMenu/GUI_Menu2.png)
 
