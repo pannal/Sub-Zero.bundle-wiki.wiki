@@ -4,6 +4,6 @@ When you select Modify for a media, you are presented with the following menu:
 
 1. Return to the main menu
 2. Return to the media
-3. Change the FPS for the current sub
+3. Change the [[FPS|FPS]] for the current sub
 4. Change the timing if the sub
 
