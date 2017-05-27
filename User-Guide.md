@@ -30,10 +30,7 @@ The Channel menu will then show, and we'll go through that in a few steps:
 ![Settings](https://github.com/pannal/Sub-Zero.bundle/blob/master/Wiki/ImagesV2/GUI/MainMenu/GUI_Menu1.png)
 
 1. On Deck Items
-    * Here you see the medias that are On Deck (returned by the Plex API), allowing you to:
-      - Refresh the item, in order to maybe pick up a missing subtitle
-      - Force Refresh, Ignoring all subs, and go hunt for them again
-      - Add the media to the internal [Ignore list](#ignore), meaning that Sub-Zero will not process that media again
+    * Here you see the medias that are On Deck (returned by the Plex API), allowing you to [[manipulate|Media]] the subtitles
 2. Recently-added Items
     * Same as above, but for Recently Added Items
 3. Items with missing subtitles
