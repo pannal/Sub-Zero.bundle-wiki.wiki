@@ -11,5 +11,5 @@ When selecting "List", you are presented with the following menu:
 
 ![List2](https://github.com/pannal/Sub-Zero.bundle/blob/master/Wiki/ImagesV2/GUI/_ITEM_/Item4-2-Action-List.png)
 
-1. List an avail sub already ready to be used as current
+1. List an avail sub already ready to be used as current, as well as the SZ Score for it. (Higher score means better match)
 2. List an avail sub already ready to be used as current (Not that this one is hearing_impaired
