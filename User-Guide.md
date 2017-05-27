@@ -38,9 +38,9 @@ The Channel menu will then show, and we'll go through that in a few steps:
      - you can then select the individual medias, and select between the medias as on above
 4. Browse all items
    * here you start by selecting a library, and then a media based on the alphabet list.
-     - after that, menu is as [this](https://github.com/pannal/Sub-Zero.bundle/wiki/Media)
+     - after that, menu is as [[this]|Media]]
 5. Search for missing subtitles
-   * runs the search-for-missing-subtitles task manually. This normally runs periodically as configured via [scheduler configuration](https://github.com/pannal/Sub-Zero.bundle/wiki/Sub%E2%80%90Zero-Configuration#scheduler-configuration). 
+   * runs the search-for-missing-subtitles task manually. This normally runs periodically as configured via [[scheduler configuration|Sub-Zero-Configuration#scheduler-configuration]]. 
 
 ![Settings](https://github.com/pannal/Sub-Zero.bundle/blob/master/Wiki/ImagesV2/GUI/MainMenu/GUI_Menu2.png)
 
@@ -55,7 +55,7 @@ The Channel menu will then show, and we'll go through that in a few steps:
 <a name="ignore"></a>
 # Ignore list
 
-There are numerous occasions where one wouldn't want a certain item or even a library be included in the periodic "Search for missing subtitles"-task or the "Items with missing subtitles" menu function. Anime libraries are a good example of that, or home videos. Perhaps you've got your favourite series in your native language and don't want subtitles for it.
+There are numerous occasions where one wouldn't want a certain item or even a library be included in the periodic "Search for missing subtitles"-task or the "Items with missing subtitles" menu function. Anime libraries are a good example of that, or home videos. Perhaps you've got your favorite series in your native language and don't want subtitles for it.
 
 The ignore list can be managed by going through your library using the "Browse all items" menu and the "Display ignore list" menu.
 
