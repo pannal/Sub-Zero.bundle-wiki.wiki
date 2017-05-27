@@ -1,3 +1,9 @@
-#TODO: Fill this out
+When selecting "List", you are presented with the following menu:
+
 ![List](https://github.com/pannal/Sub-Zero.bundle/blob/master/Wiki/ImagesV2/GUI/_ITEM_/Item4-1-Action-List.png)
+
+1. Go back to the main menu
+2. Return to the media you came from
+3. Search for avail subs for the selected language
+4. The currently active subtitle for the selected language
 
