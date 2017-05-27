@@ -7,3 +7,5 @@ When you select Modify for a media, you are presented with the following menu:
 3. Change the [[FPS|FPS]] for the current sub
 4. Change the [[timing|Timing]] if the sub
 
+![Modify2](https://github.com/pannal/Sub-Zero.bundle/blob/master/Wiki/ImagesV2/GUI/_ITEM_/Item5-2-Action-Modify.png)
+
