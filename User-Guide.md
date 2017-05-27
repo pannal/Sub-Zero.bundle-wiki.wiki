@@ -53,8 +53,8 @@ The Channel menu will then show, and we'll go through that in a few steps:
     * See [[Advanced usage|Advanced-usage]]
 
 <a name="ignore"></a>
-
 #Ignore list
+
 There are numerous occasions where one wouldn't want a certain item or even a library be included in the periodic "Search for missing subtitles"-task or the "Items with missing subtitles" menu function. Anime libraries are a good example of that, or home videos. Perhaps you've got your favourite series in your native language and don't want subtitles for it.
 
 The ignore list can be managed by going through your library using the "Browse all items" menu and the "Display ignore list" menu.
