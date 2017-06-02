@@ -8,4 +8,6 @@ When on an item, and selecting action for _Language_ subtitle, the following men
 3. [[List Language subtitles|List]]
 4. [[Modify Language subtitle|Modify]]
 
+[[Back to main page|Home]]
+
 
