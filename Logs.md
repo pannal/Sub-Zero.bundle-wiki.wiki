@@ -29,3 +29,5 @@ If above is not the issue, then we sadly need all the logs from Plex Media Serve
 How to get the logs:
 * Use [WebTools Log Module](https://forums.plex.tv/discussion/126254), if that's an installed plugin
 * [Manually](https://support.plex.tv/hc/en-us/articles/200250417-Plex-Media-Server-Log-Files)
+
+[[Back to main page|Home]]
