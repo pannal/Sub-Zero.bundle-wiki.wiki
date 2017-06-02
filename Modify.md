@@ -13,3 +13,5 @@ When you select Modify for a media, you are presented with the following menu:
 2. Remove the last added modification
 3. Manage applied modifications
 4. Restore original version
+
+[[Back to main page|Home]]
