@@ -1,5 +1,3 @@
-**TODO PAGE DONE...REMOVE THIS LINE WHEN GOING ONLINE**
-
 ## Automatic Installation (Normal installation)
 Sub-Zero is part of the Official Plex Channel Directory, so to install it, look [here](https://support.plex.tv/hc/en-us/articles/201053758)
 
