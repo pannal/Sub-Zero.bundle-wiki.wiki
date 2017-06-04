@@ -1,7 +1,5 @@
 # Welcome to the Sub-Zero wiki!
 
-**THIS IS WIKI V2.....REMOVE THIS LINE WHEN RELEASED**
-
 [![](https://img.shields.io/github/release/pannal/Sub-Zero.bundle.svg?style=flat)](https://github.com/pannal/Sub-Zero.bundle/releases) [![Maintenance](https://img.shields.io/maintenance/yes/2017.svg)]()
 
 ![Logo](https://github.com/pannal/Sub-Zero.bundle/blob/master/Wiki/ImagesV2/subzero.gif)
