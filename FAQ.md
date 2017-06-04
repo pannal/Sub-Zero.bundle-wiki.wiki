@@ -1,8 +1,6 @@
-**TODO PAGE DONE...REMOVE THIS LINE WHEN GOING ONLINE**
-
 ### Sub-Zero is not visible among the channels
-Most likely, channel mode has been disabled. See [[EnableChannel|Sub‐Zero Configuration#Enable]]
-If so, go to Settings/Agents of your server, and select the "Movies"/"Plex Movie" tab. In there, you'll find an entry for Sub-Zero, and can press the gear icon to launch the settings of it
+Most likely, channel mode has been disabled. See [[EnableChannel|Sub‐Zero Configuration#advanced-configuration]]
+If so, go to `Settings/Agents` of your server, and select the `Movies/Plex Movie` tab. In there, you'll find an entry for Sub-Zero, and can press the gear icon to launch the settings of it
 
 ### I'm running the plugin for the first time and want to have subtitles for all of my old items
 
