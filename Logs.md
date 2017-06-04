@@ -1,6 +1,6 @@
 **#TODO: Insert pic of Adv. func menu when avail**
 
-IF Sub-Zero will not launch at all, then scroll [[down|Logs#NotStarted]]
+If Sub-Zero will not launch at all, then scroll [[down|Logs#NotStarted]]
 
 # Sub-Zero is up and running
 
