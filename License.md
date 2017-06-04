@@ -1,5 +1,3 @@
-**TODO PAGE DONE...REMOVE THIS LINE WHEN GOING ONLINE**
-
 # License
 -------
 [The Unlicense](http://unlicense.org/)
