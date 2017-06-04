@@ -34,6 +34,8 @@ Uses the following libraries and their LICENSE:
 - [Toilal/rebulk](https://github.com/Toilal/rebulk) (MIT)
 - [invl/retry](https://github.com/invl/retry) (Apache 2.0)
 - [carlsverre/wraptor](https://github.com/carlsverre/wraptor) (MIT)
+- [LuminosoInsight/python-ftfy](https://github.com/LuminosoInsight/python-ftfy) (MIT)
+- [jquast/wcwidth](https://github.com/jquast/wcwidth) (MIT)
 
 [[Back to main page|Home]]
 
