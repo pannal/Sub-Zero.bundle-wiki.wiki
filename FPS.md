@@ -1,6 +1,6 @@
-**TODO PAGE DONE...REMOVE THIS LINE WHEN GOING ONLINE**
+If your current subtitle starts off okay when playing, but later on is constantly becoming faster or slower, you might have gotten a subtitle for a media file with a different framerate than your current media file.
 
-If you are experiencing, that the current subtitle is okay in the start of the media, but later on is too fast, you might wanna try and change the FPS (Frames pr. Second)
+You can change the framerate of a subtitle to match your media file:
 
 ![FPS](https://github.com/pannal/Sub-Zero.bundle/blob/master/Wiki/ImagesV2/GUI/_ITEM_/Item6-Action-Modify-FPS.png)
 
