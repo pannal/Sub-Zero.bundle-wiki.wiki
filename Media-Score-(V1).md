@@ -100,13 +100,13 @@ See [TV hearing_impaired property](#hearing_impaired-score-1).
 
 ## TV
 ### Minimum: 77 and above
-v1: `series` 44 + `season` 22 + `episode` 11 = 77
+`series` 44 + `season` 22 + `episode` 11 = 77
 
 ### Sane: 110 and above)
-v1: `series` 44 + `season` 22 + `episode` 11 + `title` 22 + `release_group` 11 = 110
+`series` 44 + `season` 22 + `episode` 11 + `title` 22 + `release_group` 11 = 110
 
 ### Ideal: 116 and above (default)
-v1: `series` 44 + `season` 22 + `episode` 11 + `title` 22 + `release_group` 11 + `format` 6 = 116
+`series` 44 + `season` 22 + `episode` 11 + `title` 22 + `release_group` 11 + `format` 6 = 116
 
 ### Exact: 137 (few to none early matches)
 verified `hash` = 137 or<br>
@@ -115,13 +115,13 @@ verified `hash` = 137 or<br>
 
 ## Movies
 ### Minimum: 23 and above
-v1: `title` 23 = 23
+`title` 23 = 23
 
 ### Sane: 33 and above (default)
-v1: `title` 23 + `format` 6 + `video_codec` 4 = 33
+`title` 23 + `format` 6 + `video_codec` 4 = 33
 
 ### Ideal: 40 and above
-v1: `title` 23 + `format` 6 + `release_group` 11 = 40
+`title` 23 + `format` 6 + `release_group` 11 = 40
 
 ### Exact: 62 (few to none early matches)
 verified `hash` 62 = 62 or<br>
