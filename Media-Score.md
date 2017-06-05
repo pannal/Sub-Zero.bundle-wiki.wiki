@@ -59,22 +59,22 @@ The movie title matches.
 A year info is given and it matches the subtitle.
 
 ### release_group (Score: 15 (v2: 15))
-See [TV hash property](#release_group-score-15).
+See [TV release_group property](#release_group-score-15).
 
 ### format (Score: 7)
-See [TV hash property](#format-score-7).
+See [TV format property](#format-score-7).
 
 ### video_codec (Score: 2)
-See [TV hash property](#video_codec-score-2).
+See [TV video_codec property](#video_codec-score-2).
 
 ### resolution (Score: 2)
-See [TV hash property](#resolution-score-2).
+See [TV resolution property](#resolution-score-2).
 
 ### audio_codec (Score: 3)
-See [TV hash property](#audio_codec-score-3).
+See [TV audio_codec property](#audio_codec-score-3).
 
 ### hearing_impaired (Score: 1)
-See [TV hash property](#hearing_impaired-score-1).
+See [TV hearing_impaired property](#hearing_impaired-score-1).
 
 
 # Defaults
