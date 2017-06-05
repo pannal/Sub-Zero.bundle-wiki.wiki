@@ -90,7 +90,7 @@ See [TV hearing_impaired property](#hearing_impaired-score-1).
 ### Sane: 337 and above (default)
 `series` 180 + `season` 30 + `episode` 30 + `year` 90 +  `format` 7 = 337
 
-### Ideal: 352 and above (default)
+### Ideal: 352 and above
 `series` 180 + `season` 30 + `episode` 30 + `year` 90 +  `release_group` 15 + `format` 7 = 352
 
 ### Exact: 359 (few to none early matches)
