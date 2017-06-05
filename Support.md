@@ -1,10 +1,10 @@
-**TODO: PAGE DONE...REMOVE THIS LINE WHEN GOING ONLINE**
-
 # Support
 
 If you have a question about Sub-Zero, please post a question in the [forum support thread](https://forums.plex.tv/discussion/186575)
 
-Also note, that you might be asked to provide logs, and if so, make sure that the [[logging level|Sub‐Zero-Configuration#wiki-develop]] is set to debug.
+Another option to get support for SZ is by joining the [SZ Slack Team](https://szslack.fragstore.net).
+
+Also note, that you might be asked to provide logs, and if so, make sure that the [[logging level|Sub‐Zero-Configuration#wiki-develop]] is set to DEBUG.
 
 To locate the log files, look [[here|Logs]]
 
@@ -14,7 +14,7 @@ If you encountered a bug, then feel free to either post in the support forum, or
 
 When creating an issue, remember:
 
-* be sure to post your logs with your log_level to DEBUG in Sub-Zero's settings
+* be sure to post your logs with your log_level to DEBUG in Sub-Zero's settings (attach them to your post; below the text input you can select files to attach)
 <a name="logging"></a>
 * get `Library/Application Support/Plex Media Server/Logs/PMS Plugin Logs/com.plexapp.agents.subzero.log`; there may be multiple logs (`com.plexapp.agents.subzero.log.*`) depending on the amount of Videos you're refreshing
 * post your log files [to any public pastebin service](http://pastebin.com/), or zip them up and post them **as an attachment or link** to the bug-ticket or [the public forum thread](https://forums.plex.tv/discussion/186575)
