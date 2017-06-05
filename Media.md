@@ -1,6 +1,4 @@
-**TODO PAGE DONE...REMOVE THIS LINE WHEN GOING ONLINE**
-
-When selecting a media, while like browsing a library from Sub-Zero, you are presented with the following menu:
+When selecting a media item, while browsing a library from Sub-Zero, you are presented with the following menu:
 
 ![Media1](https://github.com/pannal/Sub-Zero.bundle/blob/master/Wiki/ImagesV2/GUI/_ITEM_/Item1.png) 
 
@@ -9,20 +7,19 @@ When selecting a media, while like browsing a library from Sub-Zero, you are pre
 2. Find local subtitles (don't refresh metadata)
    * This will search for local subtitles, without refreshing metedata in PMS
 3. Refresh <Media title>
-   * Refresh media info, and if new/changed subtitles are present, the info will be updated
+   * Refresh media info, and if missing subtitles are now available, they'll be downloaded
    * Same as doing a refresh from Plex Web itself
 4. Force-find subtitled: <Media title>
    * This will issue a Plex Media Server "Forced Refresh"
      - All metadata except locked items will be refreshed
-     - All current subtitles will be discarded from agent downloads, and new ones will be fetched/downloaded
-     - Locally stored subs (Next to the media) will not be touched unless they're named exactly the way SZ would name the downloaded ones
+     - All subtitles previously downloaded by SZ will be overwritten by new ones
 
 ![Media2](https://github.com/pannal/Sub-Zero.bundle/blob/master/Wiki/ImagesV2/GUI/_ITEM_/Item2.png)
 
 1. [[Action for the selected language|Actions]]
 2. [[Action for the selected language|Actions]]
 3. [[Action for the selected language|Actions]]
-4. Add this media to the "ignore list", so Sub-Zero will skip this in the future
+4. Add this media item to the "ignore list", so Sub-Zero will skip this in the future
 
 [[Back to User Guide|User-Guide]]
 
