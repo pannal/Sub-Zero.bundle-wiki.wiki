@@ -14,17 +14,17 @@ Then select the Sub-Zero channel
 
 ![Click on SZ](https://github.com/pannal/Sub-Zero.bundle/blob/master/Wiki/ImagesV2/Channel/Not_Select_Gear_Icon.png)
 
-Then select "Advanced functions" (Item 4) at the very bottom
+Then select `Advanced functions` (Item 4) at the very bottom
 
 ![Adv. function](https://github.com/pannal/Sub-Zero.bundle/blob/master/Wiki/ImagesV2/GUI/MainMenu/GUI_Menu2.png)
 
-Then select "Get my logs" and a link will show.
+Then select `Get my logs` and a link will show. If you can't grab the link from the appearing popup, you can get the link from the titlebar in PlexWeb.
 Copy and paste that into a new browser tab, and a zip file will be downloaded with your log files
 <a name="NotStarted"></a>
 # Sub-Zero will not start
 
-If Sub-Zero will not show up (Not running), then first of all, check that channel mode simply hasn't been [[disabled|FAQ]]
-If above is not the issue, then we sadly need all the logs from Plex Media Server (PMS), both from PMS itself, as well as the plugin logs.
+Should Sub-Zero not show up as a channel (not running), then, first of all, check that channel mode simply hasn't been [[disabled|FAQ]].
+If above is not the issue, then we'll need all the logs from Plex Media Server (PMS), both from PMS itself, as well as the plugin logs.
 
 How to get the logs:
 * Use [WebTools Log Module](https://forums.plex.tv/discussion/126254), if that's an installed plugin
