@@ -1,5 +1,3 @@
-**TODO PAGE DONE...REMOVE THIS LINE WHEN GOING ONLINE**
-
 # Information
 Sub-Zero detects certain media properties of your media files (especially their file names) and compares them to the same properties derived from a potential subtitle.
 
@@ -8,50 +6,40 @@ Every significant property has a particular score assigned. When evaluating whic
 The minimum score a subtitle has to have for it to be downloaded by Sub-Zero can be set in the preferences dialog. The defaults should fit perfectly for most people, you may wish to customize them to your likings, though. Have a look below, then.
 
 # Properties (TV Series)
-<a name="hash-score-137"></a>
-### hash (Score: 137 (v2: 359))
+<a name="hash-score-359"></a>
+### hash (Score: 359)
 The specific hash of your local file matches against the hash given by the subtitle provider for the file(s) it matches perfectly for. This is error-prone as people tend to add wrong hashes for wrong subtitles on OpenSubtitles especially. That's why Sub-Zero sanity-checks the hashes and only applies the score if certain other parameters match correctly (`series`, `season`, `episode`, `format`).
 
-<a name="imdb_id-score-110"></a>
-### imdb_id (Score: 110 (v2: n/a))
-The IMDB ID of the subtitle provider's returned data matches your locally stored IMDB ID.
-
-### tvdb_id (Score: 88 (v2: n/a))
-The TVDB ID of the subtitle provider's returned data matches your locally stored TVDB ID.
-
-### series (Score: 44 (v2: 180))
+### series (Score: 180)
 The series title matches.
 
-### year (Score: 44 (v2: 90))
+### year (Score: 90)
 The year info of the series matches (either none given or correct one given)
 
-### title (Score: 22 (v2: n/a))
-The _episode_ title given matches.
-
-### season (Score: 11 (v2: 30))
+### season (Score: 30)
 The season number matches yours.
 
-### episode (Score: 11 (v2: 30))
+### episode (Score: 30)
 The episode number matches yours.
 
-<a name="release_group-score-11"></a>
-### release_group (Score: 11 (v2: 15))
+<a name="release_group-score-15"></a>
+### release_group (Score: 15)
 The release group for that particular subtitle matches the release group of your media file.
 
-<a name="format-score-6"></a>
-### format (Score: 6 (v2: 7))
+<a name="format-score-7"></a>
+### format (Score: 7)
 The format matches (HDTV, BluRay, WEB-DL, WEBRip, DVDRip, ...).
 
-<a name="video_codec-score-4"></a>
-### video_codec (Score: 4 (v2: 2))
+<a name="video_codec-score-2"></a>
+### video_codec (Score: 2)
 The video codec matches (x264, XViD, ...).
 
-<a name="resolution-score-4"></a>
-### resolution (Score: 4 (v2: 2))
+<a name="resolution-score-2"></a>
+### resolution (Score: 2)
 The resolution matches (720p, 1080p, ...). Probably one of the parameters that can be ignored the most. Hence the low score.
 
-<a name="audio_codec-score-2"></a>
-### audio_codec (Score: 2 (v2: 3))
+<a name="audio_codec-score-3"></a>
+### audio_codec (Score: 3)
 The audio codec matches (AAC, MP3, ...). Probably one of the parameters that can be ignored the most. Hence the low score.
 
 <a name="hearing_impaired-score-1"></a>
@@ -61,32 +49,29 @@ The hearing impaired flag matches your Sub-Zero setting. (E.g. you've got the se
 
 # Properties (Movies)
 
-### hash (Score: 62 (v2: 119))
-See [TV hash property](#hash-score-137). The only difference is the sanity check, which relies on matching `video_codec` and `format`.
+### hash (Score: 119)
+See [TV hash property](#hash-score-359). The only difference is the sanity check, which relies on matching `video_codec` and `format`.
 
-### imdb_id (Score: 62 (v2: n/a))
-See [TV hash property](#imdb_id-score-110).
-
-### title (Score: 23 (v2: 60))
+### title (Score: 60)
 The movie title matches.
 
-### year (Score: 12 (v2: 30))
+### year (Score: 30)
 A year info is given and it matches the subtitle.
 
-### release_group (Score: 11 (v2: 15))
-See [TV hash property](#release_group-score-11).
+### release_group (Score: 15 (v2: 15))
+See [TV hash property](#release_group-score-15).
 
-### format (Score: 6 (v2: 7))
-See [TV hash property](#format-score-6).
+### format (Score: 7)
+See [TV hash property](#format-score-7).
 
-### video_codec (Score: 4 (v2: 2))
-See [TV hash property](#video_codec-score-4).
+### video_codec (Score: 2)
+See [TV hash property](#video_codec-score-2).
 
-### resolution (Score: 4 (v2: 2))
-See [TV hash property](#resolution-score-4).
+### resolution (Score: 2)
+See [TV hash property](#resolution-score-2).
 
-### audio_codec (Score: 2 (v2: 3))
-See [TV hash property](#audio_codec-score-2).
+### audio_codec (Score: 3)
+See [TV hash property](#audio_codec-score-3).
 
 ### hearing_impaired (Score: 1)
 See [TV hash property](#hearing_impaired-score-1).
@@ -99,44 +84,32 @@ See [TV hash property](#hearing_impaired-score-1).
 * Exact: Find subtitles exactly matching your media file
 
 ## TV
-### Minimum: 77 and above (v2: 240)
-v1: `series` 44 + `season` 22 + `episode` 11 = 77
+### Minimum: 240 and above
+`series` 180 + `season` 30 + `episode` 30 = 240
 
-v2: `series` 180 + `season` 30 + `episode` 30 = 240
+### Sane: 337 and above (default)
+`series` 180 + `season` 30 + `episode` 30 + `year` 90 +  `format` 7 = 337
 
-### Sane: 110 and above (v2: 337 (default))
-v1: `series` 44 + `season` 22 + `episode` 11 + `title` 22 + `release_group` 11 = 110
+### Ideal: 352 and above (default)
+`series` 180 + `season` 30 + `episode` 30 + `year` 90 +  `release_group` 15 + `format` 7 = 352
 
-v2: `series` 180 + `season` 30 + `episode` 30 + `year` 90 +  `format` 7 = 337
-
-### Ideal: 116 and above (default) (v2: 352)
-v1: `series` 44 + `season` 22 + `episode` 11 + `title` 22 + `release_group` 11 + `format` 6 = 116
-
-v2: `series` 180 + `season` 30 + `episode` 30 + `year` 90 +  `release_group` 15 + `format` 7 = 352
-
-### Exact: 137 (few to none early matches) (v2: 359)
+### Exact: 359 (few to none early matches)
 verified `hash` = 137 or<br>
 `resolution` 4 + `format` 6 + `video_codec` 4 + `audio_codec` 2 + `series` 44 + `season` 11 + `episode` 11 + `year` 44 + `release_group` 11 = 137 (v2: 359)
 
 
 ## Movies
-### Minimum: 23 and above (v2: 60)
-v1: `title` 23 = 23
+### Minimum: 60 and above
+`title` 60 = 60
 
-v2: `title` 60 = 60
+### Sane: 69 and above (default)
+`title` 60 + `format` 7 + `video_codec` 2 = 69
 
-### Sane: 33 and above (default) (v2: 69)
-v1: `title` 23 + `format` 6 + `video_codec` 4 = 33
+### Ideal: 82 and above (v2: 82)
+`title` 60 + `format` 7 + `release_group` 15 = 82
 
-v2: `title` 60 + `format` 7 + `video_codec` 2 = 69
-
-### Ideal: 40 and above (v2: 82)
-v1: `title` 23 + `format` 6 + `release_group` 11 = 40
-
-v2: `title` 60 + `format` 7 + `release_group` 15 = 82
-
-### Exact: 62 (few to none early matches) (v2: 119)
-verified `hash` 62 = 62 or<br>
+### Exact: 119 (few to none early matches)
+verified `hash` 119 = 119 or<br>
 `resolution` 4 + `format` 6 + `video_codec` 4 + `audio_codec` 2 + `title` 23 + `year` 12 + `release_group` 11 = 62
 
 
