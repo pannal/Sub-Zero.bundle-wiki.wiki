@@ -3,33 +3,33 @@
 <a name="top"></a>
 # Accessing the configuration
 
-To access the configuration of Sub-Zero, first select the Channels menu, and then press the little gear icon.
+To access the configuration of Sub-Zero, first select the Channels menu, and then press the little cogs icon.
 You can also access Sub-Zero's settings from the Agents menu in your PMS configuration.
 
 ![Channels](https://github.com/pannal/Sub-Zero.bundle/blob/master/Wiki/Images/Select_Channels.png)
 ![Select Gear Icon](https://github.com/pannal/Sub-Zero.bundle/blob/master/Wiki/Images/Select_Gear_Icon.png)
 
-The configuration page will now show, and let's go through that in a couple of steps:
+The configuration page will now show. Let's go through that for a short couple of steps:
 
 ## Language configuration
 ![Language](https://github.com/pannal/Sub-Zero.bundle/blob/master/Wiki/Images/Settings-1-Language.png)
 
-1. Subtitle language (1)/(2)/(3): Your preferred languages to download subtitles for
-2. Additional Subtitle languages (Use [ISO-639-1 codes](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes), on a comma separated list)
+1. Subtitle language (1)/(2)/(3): The languages to download subtitles for
+2. Additional Subtitle languages (Use [ISO-639-1](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) or [IETF](http://data.okfn.org/data/core/language-codes#resource-ietf-language-tags) language codes, on a comma separated list)
 3. Only download foreign/forced subtitles
-4. Treat [IETF language](https://en.wikipedia.org/wiki/IETF_language_tag) tags as [ISO 639-1](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) (e.g. pt-BR = pt)
+4. Treat [IETF language](https://en.wikipedia.org/wiki/IETF_language_tag) tags as [ISO 639-1](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) (e.g. pt-BR = pt; this means that a pt-BR language tag will display as "Portuguese" in clients)
 5. Restrict to one language (Only used if you only download for one language, and will avoid MyMedia.**LangCode**.srt)
 
 ## Provider configuration
 ![Provider](https://github.com/pannal/Sub-Zero.bundle/blob/master/Wiki/Images/Settings-2-Provider.png)
 
-Sub-Zero allows you to select the best subtitle from multiple providers,thus providing a better match.
+Sub-Zero allows you to select the best subtitle from multiple providers:
 
-1. Download from OpenSubtitles if enabled. Add Username/Password for access to download more subtitles during each run
+1. Download from OpenSubtitles if enabled. Username/Password is required!
 2. Download from Podnapisi.NET if enabled
 3. Download from Addic7ed if enabled. Add Username/Password for access to download more subtitles during each run
-4. Since Addic7ed tends to have better subtitles for Shows, you can by enabling this option boost the score of subtitles from Addic7ed, when compared to other enabled providers
-5. Addic7ed: Use random user agent: Randomizes the user agent with which the Addic7ed service is being requested. Legacy feature, will be removed in one of the upcoming versions
+4. Since Addic7ed tends to have better subtitles for Shows, you boost the score of subtitles from Addic7ed, by enabling this option, when compared to other enabled providers
+5. Addic7ed: Use random user agent: Randomizes the user agent with which the Addic7ed service is being queried. Recommended for now.
 6. Download from TVsubtitles.net if enabled
 
 ## Scanning configuration
