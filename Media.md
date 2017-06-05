@@ -5,7 +5,7 @@ When selecting a media item, while browsing a library from Sub-Zero, you are pre
 1. Back to home
    * returns you to the home menu of Sub-Zero
 2. ~Find local subtitles (don't refresh metadata)~
-   * ~This will search for local subtitles, without refreshing metedata in PMS~
+   * ~This will search for local subtitles, without refreshing metedata in PMS (feature unavailable)~
 3. Refresh <Media title>
    * Refresh media info, and if missing subtitles are now available, they'll be downloaded
    * Same as doing a refresh from Plex Web itself
