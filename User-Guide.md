@@ -1,6 +1,6 @@
 **TODO PAGE DONE...REMOVE THIS LINE WHEN GOING ONLINE**
 
-# Preword
+# Preface
 When you are reading this page, we assume, that you already [[installed|Installation]] and [[configured|Configuration]] Sub-Zero, and if not, then please do that first.
 
 # Recommended steps
@@ -13,7 +13,7 @@ Create an account and provide your credentials if using the following providers 
 # Attention on the initial refresh
 When you first use this plugin and run a refresh on all of your media, you may be blacklisted out of excessive usage by some or all of the subtitle providers depending on your library's size. This will result in a bunch of errors in the log files as well as missing subtitles.
 
-Just be patient, after a day most of those providers will allow you to access them again and you can refresh the remaining items. If you use the default settings, this will also skip the items it has already downloaded all the wanted languages for. Also, as subtitles will be missing, the scheduler should pick up the items with missing subtitles automatically.
+Just be patient, after a day most of those providers will allow you to access them again and you can refresh the remaining items. When you use the default settings, this will also skip the items it has already downloaded all the wanted languages for. Also, as subtitles will be missing, the scheduler should pick up the items with missing subtitles automatically.
 
 # Channel Menu
 
@@ -30,14 +30,13 @@ The Channel menu will then show, and we'll go through that in a few steps:
 ![Settings](https://github.com/pannal/Sub-Zero.bundle/blob/master/Wiki/ImagesV2/GUI/MainMenu/GUI_Menu1.png)
 
 1. On Deck Items
-    * Here you see the medias that are On Deck (returned by the Plex API), allowing you to [[manipulate|Media]] the subtitles
+    * shows On Deck media (returned by the Plex API), allowing you to [[manipulate|Media]] the existing, or list available subtitles
 2. Recently-added Items
-    * Same as above, but for Recently Added Items
+    * same as above, but for Recently Added Items
 3. Items with missing subtitles
-   * Here you search for items considered recent (See the [[Sub‐Zero Configuration|Sub‐Zero-Configuration]] menu)
-     - you can then select the individual medias, and select between the medias as on above
+   * search for items considered recent (See the [[Sub‐Zero Configuration|Sub‐Zero-Configuration]] menu)
 4. Browse all items
-   * here you start by selecting a library, and then a media based on the alphabet list.
+   * start by selecting a library, and then media based on the alphabetically ordered list.
      - after that, menu is as [[this|Media]]
 5. Search for missing subtitles
    * runs the search-for-missing-subtitles task manually. This normally runs periodically as configured via [[scheduler configuration|Sub‐Zero-Configuration#scheduler-configuration]]. 
@@ -45,31 +44,29 @@ The Channel menu will then show, and we'll go through that in a few steps:
 ![Settings](https://github.com/pannal/Sub-Zero.bundle/blob/master/Wiki/ImagesV2/GUI/MainMenu/GUI_Menu2.png)
 
 1. Display [Ignore list](#ignore)
-    * List all items in the [Ignore list](#ignore), and allowing you to remove an item, if needed
+    * lists all items currently in the [Ignore list](#ignore), and allowing you to remove it
 2. Display History of latest downloaded subtitles
 3. Refresh
-    * This will refresh the status of the Channel menu
+    * refresh the status of the Channel menu
 4. Advanced functions
     * See [[Advanced usage|Advanced-usage]]
 
 <a name="ignore"></a>
 # Ignore list
 
-There are numerous occasions where one wouldn't want a certain item or even a library be included in the periodic "Search for missing subtitles"-task or the "Items with missing subtitles" menu function. Anime libraries are a good example of that, or home videos. Perhaps you've got your favorite series in your native language and don't want subtitles for it.
+There are numerous occasions where one wouldn't want a certain item or even a library be included in the periodic `Search for missing subtitles`-task or the `Items with missing subtitles` menu function. Anime libraries are a good example of that, or home videos. Perhaps you've got your favorite series in your native language and don't want subtitles for it.
 
-The ignore list can be managed by going through your library using the "Browse all items" menu and the "Display ignore list" menu.
+The ignore list can be managed by going through your library using the `Browse all items` menu and the `Display ignore list` menu.
 
 # Scheduler
 
-The built-in scheduler is capable of running a number of tasks periodically in a separate Thread of the plugin. This currently is used to automatically periodically search for new subtitles for your media items. See [[Sub‐Zero Configuration|Sub‐Zero-Configuration#wiki-scheduler]]
+The built-in scheduler is capable of running a number of tasks periodically in a separate Thread of the plugin. This currently is used to automatically periodically search for new and better subtitles for your media items. See [[Sub‐Zero Configuration|Sub‐Zero-Configuration#wiki-scheduler]]
 
 # Physically Ignoring Media
 
 Sometimes subtitles aren't needed or wanted for parts of your library.
 
 When a file named `subzero.ignore`, `.subzero.ignore`, or `.nosz` is found by the plugin in any of your library's folders, be it the section itself, a TV show, a movie, or even a season, Sub-Zero will skip processing the contents of that folder on a scheduled run.
-
-BETA notes: This may still mean that the scheduler task for missing subtitles triggers refresh actions on those items, but the refresh handler itself will skip those.
 
 [[Next page|Advanced-usage]]
 
