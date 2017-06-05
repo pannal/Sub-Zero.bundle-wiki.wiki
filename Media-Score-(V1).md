@@ -65,7 +65,7 @@ The hearing impaired flag matches your Sub-Zero setting. (E.g. you've got the se
 See [TV hash property](#hash-score-137). The only difference is the sanity check, which relies on matching `video_codec` and `format`.
 
 ### imdb_id (Score: 62)
-See [TV hash property](#imdb_id-score-110).
+See [TV imdb_id property](#imdb_id-score-110).
 
 ### title (Score: 23)
 The movie title matches.
@@ -74,22 +74,22 @@ The movie title matches.
 A year info is given and it matches the subtitle.
 
 ### release_group (Score: 11)
-See [TV hash property](#release_group-score-11).
+See [TV release_group property](#release_group-score-11).
 
 ### format (Score: 6)
-See [TV hash property](#format-score-6).
+See [TV format property](#format-score-6).
 
 ### video_codec (Score: 4)
-See [TV hash property](#video_codec-score-4).
+See [TV video_codec property](#video_codec-score-4).
 
 ### resolution (Score: 4)
-See [TV hash property](#resolution-score-4).
+See [TV resolution property](#resolution-score-4).
 
 ### audio_codec (Score: 2)
-See [TV hash property](#audio_codec-score-2).
+See [TV audio_codec property](#audio_codec-score-2).
 
 ### hearing_impaired (Score: 1)
-See [TV hash property](#hearing_impaired-score-1).
+See [TV hearing_impaired property](#hearing_impaired-score-1).
 
 
 # Defaults
