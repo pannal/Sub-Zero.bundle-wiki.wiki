@@ -1,4 +1,4 @@
-When on an item, and selecting action for _Language_ subtitle, the following menu will be seen
+When on an item, and selecting action for _Language_ subtitle, the following menu will appear
 ![Action](https://github.com/pannal/Sub-Zero.bundle/blob/master/Wiki/ImagesV2/GUI/_ITEM_/Item3-Action-List.png)
 
 1. Return to main Sub-Zero menu
