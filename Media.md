@@ -9,7 +9,7 @@ When selecting a media item, while browsing a library from Sub-Zero, you are pre
 3. Refresh <Media title>
    * Refresh media info, and if missing subtitles are now available, they'll be downloaded
    * Same as doing a refresh from Plex Web itself
-4. Force-find subtitled: <Media title>
+4. Force-find subtitles: <Media title>
    * This will issue a Plex Media Server "Forced Refresh"
      - All metadata except locked items will be refreshed
      - All subtitles previously downloaded by SZ will be overwritten by new ones
