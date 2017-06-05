@@ -94,8 +94,8 @@ See [TV hearing_impaired property](#hearing_impaired-score-1).
 `series` 180 + `season` 30 + `episode` 30 + `year` 90 +  `release_group` 15 + `format` 7 = 352
 
 ### Exact: 359 (few to none early matches)
-verified `hash` = 137 or<br>
-`resolution` 4 + `format` 6 + `video_codec` 4 + `audio_codec` 2 + `series` 44 + `season` 11 + `episode` 11 + `year` 44 + `release_group` 11 = 137 (v2: 359)
+verified `hash` = 359 or<br>
+`resolution` 2 + `format` 7 + `video_codec` 2 + `audio_codec` 3 + `series` 180 + `season` 30 + `episode` 30 + `year` 90 + `release_group` 15 = 359
 
 
 ## Movies
@@ -110,7 +110,7 @@ verified `hash` = 137 or<br>
 
 ### Exact: 119 (few to none early matches)
 verified `hash` 119 = 119 or<br>
-`resolution` 4 + `format` 6 + `video_codec` 4 + `audio_codec` 2 + `title` 23 + `year` 12 + `release_group` 11 = 62
+`resolution` 2 + `format` 7 + `video_codec` 2 + `audio_codec` 3 + `title` 60 + `year` 30 + `release_group` 15 = 119
 
 
 # Special scores
