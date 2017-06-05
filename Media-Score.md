@@ -99,13 +99,13 @@ verified `hash` = 359 or<br>
 
 
 ## Movies
-### Minimum: 60 and above
+### Minimum: 60 and above (default)
 `title` 60 = 60
 
-### Sane: 69 and above (default)
+### Sane: 69 and above
 `title` 60 + `format` 7 + `video_codec` 2 = 69
 
-### Ideal: 82 and above (v2: 82)
+### Ideal: 82 and above
 `title` 60 + `format` 7 + `release_group` 15 = 82
 
 ### Exact: 119 (few to none early matches)
